@@ -25,4 +25,4 @@ console.log ("file updates successfully")
 
 fs.rm("notes.txt" , (err)=>{
     if(err){console.log(err)}
-})
+}) h
