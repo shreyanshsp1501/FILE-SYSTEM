@@ -4,6 +4,7 @@ fs.stat("notes.txt" , (err , stats) =>{
             console.log(err);
             return
         }
+        
         console.log("information about [notes.txt]" , stats)
         console.log("size of the file [notes.txt]", stats.size , "bytes")
         console.log("creation time of the file[notes.txt]" , stats.birthtime.toISOString().split("T"))
