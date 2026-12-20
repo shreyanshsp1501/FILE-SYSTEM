@@ -11,5 +11,6 @@ function sizeChecker(filename){
     else{
         console.log("file has been submitted");
     }
+    
 }
 sizeChecker("notes.txt")
