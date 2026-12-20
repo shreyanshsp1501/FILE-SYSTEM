@@ -14,7 +14,6 @@ readStream.on("error", (error) => {
 });
 const writeStream = fs.createWriteStream("output.txt");
 writeStream.write("Hello\n");
-
 writeStream.on("finish", () => {
     console.log("Data has been written");
 });
