@@ -6,7 +6,6 @@ readStream.on("data", (chunk) => {
     console.log("Data Received");
     console.log("Data:", chunk);
 });
-
 readStream.on("end", () => {
     console.log("END");
 });
