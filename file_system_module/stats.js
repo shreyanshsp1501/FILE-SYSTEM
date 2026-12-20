@@ -11,7 +11,6 @@ fs.stat("notes.txt" , (err , stats) =>{
 
 })
 
-
 fs.stat("./myfolder1", (err, stats)=>{
     if(err){
         console.log(err);
