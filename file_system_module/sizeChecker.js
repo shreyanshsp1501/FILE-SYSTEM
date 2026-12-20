@@ -7,6 +7,7 @@ function sizeChecker(filename){
     if(stats.size > limit){
         console.log(`file should be less than ${limit}`);
     }
+        
     else{
         console.log("file has been submitted");
     }
