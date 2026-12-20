@@ -4,6 +4,7 @@ fs.writeFile("notes.txt" , "jai dada parshuram" , (err)=>{
         console.log(err);
         return
     }
+    
     console.log("data successfully written in the file notes.txt")
 })
 fs.readFile("notes.txt" , "utf-8" , (err , data)=>{
