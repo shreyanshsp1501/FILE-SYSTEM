@@ -9,7 +9,6 @@ readStream.on("data", (chunk) => {
 readStream.on("end", () => {
     console.log("END");
 });
-
 readStream.on("error", (error) => {
     console.log("Error:", error.message);
 });
