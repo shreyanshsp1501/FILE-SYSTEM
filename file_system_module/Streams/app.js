@@ -17,7 +17,6 @@ writeStream.write("Hello\n");
 writeStream.on("finish", () => {
     console.log("Data has been written");
 });
-
 writeStream.on("error", (error) => {
     console.log("Error:", error.message);
 });
