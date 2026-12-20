@@ -4,6 +4,7 @@ fs.mkdir("./myfolder1/myfolder2/myfolder3" , {recursive: true} ,(err)=>{
         console.log(err);
         return
     }
+    
     console.log("directory created successfully");
     fs.writeFile("hello.txt", "the" , (err)=>{
         if (err){
