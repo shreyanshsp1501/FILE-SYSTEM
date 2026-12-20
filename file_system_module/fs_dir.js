@@ -14,6 +14,7 @@ fs.mkdir("./myfolder1/myfolder2/myfolder3" , {recursive: true} ,(err)=>{
         
          console.log("file created successfully");
     })
+    
     fs.readdir("./myfolder" , (err , files)=>{
         if(err){
             console.log(err);
