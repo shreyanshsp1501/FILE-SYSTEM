@@ -22,6 +22,7 @@ fs.appendFile("notes.txt" , updateData , (err)=>{
     console.log(err);
     return;
 }
+    
 console.log ("file updates successfully")
 }) 
 
